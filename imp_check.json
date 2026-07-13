@@ -1,0 +1,5 @@
+{
+  "run_bot": "(transport: pipecat.transports.base_transport.BaseTransport, runner_args: pipecat.runner.types.RunnerArguments, telephony: bool = False)",
+  "voice_app": "FastAPI",
+  "ok": true
+}

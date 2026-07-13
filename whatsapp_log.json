@@ -1,0 +1,33 @@
+{
+  "e0552f9e358f": {
+    "name": "Mayunish Kumar",
+    "phone": "8789192262",
+    "lead": {
+      "name": "Mayunish Kumar",
+      "phone": "8789192262",
+      "location": "Gandhi Maidan",
+      "project": null,
+      "date": "2026-06-30",
+      "time": null
+    },
+    "confirmation": {
+      "status": "failed",
+      "ts": "2026-06-29T17:37:30",
+      "text": "Namaste Mayunish Kumar,\n\nAapka site visit confirm ho gaya hai. ✅\nProject: Gandhi Maidan\nDate & Time: Tuesday, 30 June\nLocation: Gandhi Maidan\n\nKisi badlav ke liye humein call karein.\n– Shree Balaji Properties"
+    },
+    "reminders": [
+      {
+        "type": "24h",
+        "due_at": "2026-06-29T10:00:00",
+        "status": "skipped",
+        "ts": null
+      },
+      {
+        "type": "2h",
+        "due_at": "2026-06-30T08:00:00",
+        "status": "skipped",
+        "ts": "2026-06-30T08:00:15"
+      }
+    ]
+  }
+}

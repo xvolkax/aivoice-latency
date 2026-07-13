@@ -1,0 +1,17 @@
+[Unit]
+Description=Priya Dashboard API - port 8080
+After=network.target
+
+[Service]
+Type=simple
+User=priya
+WorkingDirectory=/opt/priya
+EnvironmentFile=/opt/priya/.env
+ExecStart=/opt/priya/.venv/bin/python dashboard.py
+Restart=always
+RestartSec=3
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

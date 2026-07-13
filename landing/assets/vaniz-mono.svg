@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 52" width="210" height="52" role="img" aria-label="Vaniz" fill="currentColor" style="color:#0F1329">
+  <!-- mark: single-colour speech bubble + V sound-wave -->
+  <g transform="translate(2,4) scale(0.9167)">
+    <path d="M15 34 L15 44 L24.5 34 Z"/>
+    <rect x="4" y="5" width="40" height="31" rx="10.5" fill="none" stroke="currentColor" stroke-width="2.6"/>
+    <rect x="12.4" y="12"   width="3.2" height="18.5" rx="1.6"/>
+    <rect x="17.9" y="19"   width="3.2" height="11.5" rx="1.6"/>
+    <rect x="23.4" y="24.5" width="3.2" height="6"    rx="1.6"/>
+    <rect x="28.9" y="19"   width="3.2" height="11.5" rx="1.6"/>
+    <rect x="34.4" y="12"   width="3.2" height="18.5" rx="1.6"/>
+  </g>
+  <text x="60" y="35" font-family="'Plus Jakarta Sans','Segoe UI',Arial,sans-serif" font-size="30" font-weight="800" letter-spacing="-1" fill="currentColor">Vaniz</text>
+</svg>

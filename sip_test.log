@@ -1,0 +1,181 @@
+15:41:27.239  ======================================================================
+15:41:27.240  SIP TRUNK TEST  —  2026-06-29T15:41:27.240617
+15:41:27.242  Server: dbb5b739.sip.vobiz.ai:5060  User: aivoiceout  Dest: +918049280461
+15:41:27.242  ======================================================================
+
+15:41:27.625  DNS: dbb5b739.sip.vobiz.ai -> 13.203.7.132
+
+15:41:27.626  Local socket: 192.168.2.80:50629
+
+15:41:27.626  ### PHASE 1: REGISTRATION ###
+
+15:41:27.626  >>> SENT (411 bytes)
+15:41:27.626      REGISTER sip:dbb5b739.sip.vobiz.ai SIP/2.0
+15:41:27.626      Via: SIP/2.0/UDP 192.168.2.80:50629;branch=z9hG4bKd808196342bf4445;rport
+15:41:27.627      Max-Forwards: 70
+15:41:27.627      From: <sip:aivoiceout@dbb5b739.sip.vobiz.ai>;tag=f5464e6d
+15:41:27.627      To: <sip:aivoiceout@dbb5b739.sip.vobiz.ai>
+15:41:27.627      Call-ID: 56a6258f605c4c03939fb55f1d7a478f
+15:41:27.627      CSeq: 1 REGISTER
+15:41:27.627      Contact: <sip:aivoiceout@192.168.2.80:50629>
+15:41:27.627      Expires: 300
+15:41:27.627      User-Agent: PriyaSIPTest/1.0
+15:41:27.628      Content-Length: 0
+15:41:27.628      
+15:41:27.628  
+15:41:27.665  <<< RECV (438 bytes)
+15:41:27.666      SIP/2.0 401 Unauthorized
+15:41:27.666      Via: SIP/2.0/UDP 192.168.2.80:50629;branch=z9hG4bKd808196342bf4445
+15:41:27.666      From: <sip:aivoiceout@dbb5b739.sip.vobiz.ai>;tag=f5464e6d
+15:41:27.666      To: <sip:aivoiceout@dbb5b739.sip.vobiz.ai>;tag=89a62a1aa99fa41dfcb27d233ead90e0.99f03b86
+15:41:27.666      Call-ID: 56a6258f605c4c03939fb55f1d7a478f
+15:41:27.666      CSeq: 1 REGISTER
+15:41:27.666      WWW-Authenticate: Digest realm="dbb5b739.sip.vobiz.ai", nonce="akJF+2pCRM+sV0Y9JrOjMYJw9O89+Tmu"
+15:41:27.666      Server: Vobiz
+15:41:27.667      Content-Length: 0
+15:41:27.667      
+15:41:27.667  
+15:41:27.668  --> Auth challenge (401). realm=dbb5b739.sip.vobiz.ai qop=None
+
+15:41:27.668  >>> SENT (607 bytes)
+15:41:27.669      REGISTER sip:dbb5b739.sip.vobiz.ai SIP/2.0
+15:41:27.669      Via: SIP/2.0/UDP 192.168.2.80:50629;branch=z9hG4bK3195ffbbf716455f;rport
+15:41:27.669      Max-Forwards: 70
+15:41:27.669      From: <sip:aivoiceout@dbb5b739.sip.vobiz.ai>;tag=f5464e6d
+15:41:27.669      To: <sip:aivoiceout@dbb5b739.sip.vobiz.ai>
+15:41:27.669      Call-ID: 56a6258f605c4c03939fb55f1d7a478f
+15:41:27.670      CSeq: 2 REGISTER
+15:41:27.670      Contact: <sip:aivoiceout@192.168.2.80:50629>
+15:41:27.670      Expires: 300
+15:41:27.670      User-Agent: PriyaSIPTest/1.0
+15:41:27.670      Authorization: Digest username="aivoiceout", realm="dbb5b739.sip.vobiz.ai", nonce="akJF+2pCRM+sV0Y9JrOjMYJw9O89+Tmu", uri="sip:dbb5b739.sip.vobiz.ai", response="3f1f9791606fcff32eeec53287e15fd6"
+15:41:27.670      Content-Length: 0
+15:41:27.670      
+15:41:27.670  
+15:41:27.708  <<< RECV (388 bytes)
+15:41:27.709      SIP/2.0 200 OK
+15:41:27.709      Via: SIP/2.0/UDP 192.168.2.80:50629;branch=z9hG4bK3195ffbbf716455f
+15:41:27.709      From: <sip:aivoiceout@dbb5b739.sip.vobiz.ai>;tag=f5464e6d
+15:41:27.709      To: <sip:aivoiceout@dbb5b739.sip.vobiz.ai>;tag=89a62a1aa99fa41dfcb27d233ead90e0.244e3b86
+15:41:27.710      Call-ID: 56a6258f605c4c03939fb55f1d7a478f
+15:41:27.710      CSeq: 2 REGISTER
+15:41:27.710      Contact: <sip:aivoiceout@192.168.2.80:50629>;expires=300
+15:41:27.710      Server: Vobiz
+15:41:27.710      Content-Length: 0
+15:41:27.710      
+15:41:27.711  
+15:41:27.711  
+✅ REGISTERED — 200 OK in 85 ms
+
+15:41:27.712  ### PHASE 2: OUTBOUND INVITE (probe only, will CANCEL) ###
+
+15:41:27.712  >>> SENT (602 bytes)
+15:41:27.712      INVITE sip:918049280461@dbb5b739.sip.vobiz.ai SIP/2.0
+15:41:27.713      Via: SIP/2.0/UDP 192.168.2.80:50629;branch=z9hG4bK4d5ecbad94a341eb;rport
+15:41:27.713      Max-Forwards: 70
+15:41:27.713      From: <sip:aivoiceout@dbb5b739.sip.vobiz.ai>;tag=d7d25553
+15:41:27.713      To: <sip:918049280461@dbb5b739.sip.vobiz.ai>
+15:41:27.714      Call-ID: d2ab93fc9f2f4369b440111951f2320e
+15:41:27.714      CSeq: 1 INVITE
+15:41:27.714      Contact: <sip:aivoiceout@192.168.2.80:50629>
+15:41:27.714      User-Agent: PriyaSIPTest/1.0
+15:41:27.714      Content-Type: application/sdp
+15:41:27.714      Content-Length: 161
+15:41:27.714      
+15:41:27.715      v=0
+15:41:27.715      o=- 6910378 1 IN IP4 192.168.2.80
+15:41:27.715      s=test
+15:41:27.715      c=IN IP4 192.168.2.80
+15:41:27.715      t=0 0
+15:41:27.715      m=audio 40000 RTP/AVP 0 8
+15:41:27.716      a=rtpmap:0 PCMU/8000
+15:41:27.717      a=rtpmap:8 PCMA/8000
+15:41:27.717      a=sendrecv
+15:41:27.717  
+15:41:27.755  <<< RECV (469 bytes)
+15:41:27.755      SIP/2.0 407 Proxy Authentication Required
+15:41:27.756      Via: SIP/2.0/UDP 192.168.2.80:50629;branch=z9hG4bK4d5ecbad94a341eb
+15:41:27.756      From: <sip:aivoiceout@dbb5b739.sip.vobiz.ai>;tag=d7d25553
+15:41:27.756      To: <sip:918049280461@dbb5b739.sip.vobiz.ai>;tag=89a62a1aa99fa41dfcb27d233ead90e0.d4397a42
+15:41:27.756      Call-ID: d2ab93fc9f2f4369b440111951f2320e
+15:41:27.756      CSeq: 1 INVITE
+15:41:27.757      Proxy-Authenticate: Digest realm="dbb5b739.sip.vobiz.ai", nonce="akJF+2pCRM+sV0Y9JrOjMYJw9O89+Tmu", qop="auth"
+15:41:27.757      Server: Vobiz
+15:41:27.757      Content-Length: 0
+15:41:27.757      
+15:41:27.757  
+15:41:27.758  >>> SENT (861 bytes)
+15:41:27.758      INVITE sip:918049280461@dbb5b739.sip.vobiz.ai SIP/2.0
+15:41:27.758      Via: SIP/2.0/UDP 192.168.2.80:50629;branch=z9hG4bK4d5ecbad94a341eb;rport
+15:41:27.758      Max-Forwards: 70
+15:41:27.758      From: <sip:aivoiceout@dbb5b739.sip.vobiz.ai>;tag=d7d25553
+15:41:27.758      To: <sip:918049280461@dbb5b739.sip.vobiz.ai>
+15:41:27.758      Call-ID: d2ab93fc9f2f4369b440111951f2320e
+15:41:27.758      CSeq: 2 INVITE
+15:41:27.759      Contact: <sip:aivoiceout@192.168.2.80:50629>
+15:41:27.759      User-Agent: PriyaSIPTest/1.0
+15:41:27.759      Authorization: Digest username="aivoiceout", realm="dbb5b739.sip.vobiz.ai", nonce="akJF+2pCRM+sV0Y9JrOjMYJw9O89+Tmu", uri="sip:918049280461@dbb5b739.sip.vobiz.ai", response="98a366cdf00564f8f1acbf01e7f3f137", qop=auth, nc=00000001, cnonce="0d06eff39ac64857"
+15:41:27.759      Content-Type: application/sdp
+15:41:27.759      Content-Length: 161
+15:41:27.759      
+15:41:27.759      v=0
+15:41:27.759      o=- 6910378 1 IN IP4 192.168.2.80
+15:41:27.759      s=test
+15:41:27.759      c=IN IP4 192.168.2.80
+15:41:27.760      t=0 0
+15:41:27.760      m=audio 40000 RTP/AVP 0 8
+15:41:27.760      a=rtpmap:0 PCMU/8000
+15:41:27.760      a=rtpmap:8 PCMA/8000
+15:41:27.760      a=sendrecv
+15:41:27.761  
+15:41:27.801  <<< RECV (288 bytes)
+15:41:27.801      SIP/2.0 100 Trying
+15:41:27.802      Via: SIP/2.0/UDP 192.168.2.80:50629;branch=z9hG4bK4d5ecbad94a341eb
+15:41:27.802      From: <sip:aivoiceout@dbb5b739.sip.vobiz.ai>;tag=d7d25553
+15:41:27.802      To: <sip:918049280461@dbb5b739.sip.vobiz.ai>
+15:41:27.802      Call-ID: d2ab93fc9f2f4369b440111951f2320e
+15:41:27.803      CSeq: 2 INVITE
+15:41:27.803      Server: Vobiz
+15:41:27.803      Content-Length: 0
+15:41:27.803      
+15:41:27.803  
+15:41:27.827  <<< RECV (337 bytes)
+15:41:27.827      SIP/2.0 403 Forbidden
+15:41:27.827      Via: SIP/2.0/UDP 192.168.2.80:50629;branch=z9hG4bK4d5ecbad94a341eb
+15:41:27.827      From: <sip:aivoiceout@dbb5b739.sip.vobiz.ai>;tag=d7d25553
+15:41:27.827      To: <sip:918049280461@dbb5b739.sip.vobiz.ai>;tag=0916b34b607bc744caee9ba25a4fdc44-d4397a42
+15:41:27.827      Call-ID: d2ab93fc9f2f4369b440111951f2320e
+15:41:27.828      CSeq: 2 INVITE
+15:41:27.828      Server: Vobiz
+15:41:27.828      Content-Length: 0
+15:41:27.828      
+15:41:27.828  
+15:41:27.828  --> Sending CANCEL to abort the INVITE.
+
+15:41:28.266  <<< RECV (337 bytes)
+15:41:28.266      SIP/2.0 403 Forbidden
+15:41:28.266      Via: SIP/2.0/UDP 192.168.2.80:50629;branch=z9hG4bK4d5ecbad94a341eb
+15:41:28.267      From: <sip:aivoiceout@dbb5b739.sip.vobiz.ai>;tag=d7d25553
+15:41:28.267      To: <sip:918049280461@dbb5b739.sip.vobiz.ai>;tag=0916b34b607bc744caee9ba25a4fdc44-d4397a42
+15:41:28.267      Call-ID: d2ab93fc9f2f4369b440111951f2320e
+15:41:28.267      CSeq: 2 INVITE
+15:41:28.268      Server: Vobiz
+15:41:28.268      Content-Length: 0
+15:41:28.268      
+15:41:28.268  
+15:41:28.270  
+======================================================================
+15:41:28.270  FINAL REPORT
+15:41:28.272  ======================================================================
+15:41:28.272  Registration status : SUCCESS (200 OK)
+15:41:28.272  Authentication      : SUCCESS (credentials accepted)
+15:41:28.273  REGISTER codes      : [401, 200]
+15:41:28.273  Registration latency: 85 ms
+15:41:28.273  Outbound capability : BLOCKED — 403 Forbidden.
+15:41:28.273  INVITE codes        : [407, 100, 403]
+15:41:28.273  Time to 1st response: 91 ms
+15:41:28.273  Call-setup latency  : 116 ms
+15:41:28.273  Audio connection    : not measured (no RTP in this test)
+15:41:28.274  Issues found:
+15:41:28.274    - 403 on INVITE: trial account likely cannot dial PSTN, or destination/route not permitted.
+15:41:28.275  ======================================================================

@@ -1,0 +1,33 @@
+# Core framework + the service plugins this bot uses.
+#
+# NOTE on Daily: the `daily-python` SDK has NO Windows wheels (Linux/macOS only).
+# So on Windows we use the built-in SmallWebRTC transport (the `webrtc` extra),
+# which gives a local browser test UI at http://localhost:7860 with no Daily key.
+# To use the Daily cloud transport (shareable links), run on Linux/macOS/WSL/Docker
+# and add `daily` to the extras below.
+pipecat-ai[webrtc,silero,deepgram,groq,cartesia,sarvam,elevenlabs,google,openai,runner,websocket]
+
+# Outbound telephony: Vobiz media-stream serializer for Pipecat (adds
+# pipecat.serializers.vobiz). Used by voice_server.py for outbound PSTN calls.
+pipecat-vobiz>=0.0.3,<0.1
+
+# Async HTTP used by Pipecat services + voice_server.
+aiohttp>=3.9
+
+# Loads the .env file at startup.
+python-dotenv>=1.0
+
+# Web servers (voice_server.py + dashboard.py) and the dashboard API.
+fastapi>=0.110
+uvicorn>=0.29
+
+# WhatsApp (Meta Cloud API fallback) + AiSensy HTTP calls.
+requests>=2.31
+
+# Google Sheets integration (sheets.py): lead + knowledge sheets.
+gspread>=6.0
+google-auth>=2.28
+
+# NOTE: For a reproducible production deploy, prefer the exact pinned set:
+#   uv pip install -r requirements-lock.txt
+# (generated via `uv pip freeze` from the known-good dev environment).

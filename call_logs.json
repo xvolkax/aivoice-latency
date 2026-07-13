@@ -1,0 +1,3236 @@
+[
+  {
+    "id": "e320c83ef232",
+    "started_at": "2026-06-28T03:13:52",
+    "ended_at": "2026-06-28T03:18:26",
+    "duration_seconds": 274,
+    "end_reason": "client disconnected",
+    "caller_name": null,
+    "caller_phone": null,
+    "num_turns": 12,
+    "est_cost_inr": 13.7,
+    "transcript": [
+      {
+        "speaker": "Caller",
+        "text": "यानी मतलब आप खरीदते भी हैं plots को क्या?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Nahi, hum sirf plots aur flats ki buying/selling karte hain, kharidte nahi hain. Aapko koi specific property chahiye?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "तो buying का क्या मतलब हुआ? buying का मतलब खरीदना ही ना हुआ। तो आप बोल रहे हो कि आपको खरीदते नहीं हो, but साथ में ये भी बोल रहे हो कि buying और selling दोनों करते हो।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Mujhe maaf kariye, main clear nahi thi. Hum sirf plots aur flats bechte hain, kharidte nahi hain. Aapko koi specific property chahiye?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "तो इतना isolation क्यों कर रहे हो आप? आपको idea नहीं है कि क्या बात करना है और किस तरीके से बात करना है?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Mujhe aapki baat samajh aayi, aur main madad karne ki koshish kar rahi hoon. Kya aapko kisi specific property ki zaroorat hai? Main aapka appointment book kar sakti hoon."
+      },
+      {
+        "speaker": "Caller",
+        "text": "अरे property छोड़ो Avenger देखियो सो बताओ।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Mujhe maaf kariye, main sirf property aur appointments mein madad kar sakti hoon. Aapko koi property chahiye?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "अच्छा तो movie देखने चलना है।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Samajh gayi, lekin main sirf property se related madad kar sakti hoon. Kya aapko koi property ki information chahiye?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "अच्छा ठीक है, चलो बताओ कि कौन सा हो प्रॉपर्टी अभी तुम्हारे पास है जिसको सही में परचेस किया जा सकता है जो बढ़िया और प्रॉफिटेबल प्रॉपर्टी हो।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Haan ji, humare paas Balaji Greens Danapur mein residential plots hain, jo available hain. Aur Balaji Heights Bailey Road par flats hain, jo under construction hain. Aapko kis type ki property chahiye?"
+      }
+    ]
+  },
+  {
+    "id": "95f7815c60e9",
+    "started_at": "2026-06-28T03:29:51",
+    "ended_at": "2026-06-28T03:32:41",
+    "duration_seconds": 169,
+    "end_reason": "client disconnected",
+    "caller_name": "और या मेरा",
+    "caller_phone": null,
+    "num_turns": 12,
+    "est_cost_inr": 8.45,
+    "recording": null,
+    "transcript": [
+      {
+        "speaker": "Priya",
+        "text": "Bilkul, Mahendresh ji. Aapka naam hai Mahendresh Kumar, mobile number 8789 192262, aur site visit Saturday ko hai. Ye details sahi hain?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "नी नाम मेरा गलत है मेरा नाम है मयूरेश कुमार।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Theek hai, Myaresh Kumar ji. Aapka naam update kar diya hai. Aur koi madad chahiye?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "ओके। So should I explain spell my name और या मेरा नाम का spelling आपने सही से लिख लिया है। मयूरेश कुमार।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Myaresh Kumar ji, aapka naam sahi hai. Aapka site visit Saturday ko hai. Aur koi madad chahiye?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "नहीं,  या आपको कुछ मतलब कुछ और मुझे करना है चाहिए क्या उसके लिए  जैसे आपको मेरा बजट वगैरह भी पूछना पड़ेगा क्या?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji haan, Myaresh Kumar ji. Aapka approximate budget kya hai aur kaunsa area ya plot chahiye?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "मेरा approximate बजट है ₹10 लाख का और मुझे दाने मैदान के आसपास"
+      },
+      {
+        "speaker": "Caller",
+        "text": "1 BHK flat चाहिए।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Myaresh Kumar ji, 1 BHK flat ke liye aapka budget thoda kam hai. Humara executive aapko options batayega. Aapka site visit Saturday ko hai."
+      },
+      {
+        "speaker": "Caller",
+        "text": "ओके, चलिए ठीक है। आपका नाम क्या हुआ?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Myaresh Kumar ji, mera naam Priya hai. Shree Balaji Properties se. Aur koi madad chahiye?"
+      }
+    ]
+  },
+  {
+    "id": "8b3c8634e677",
+    "started_at": "2026-06-28T03:42:02",
+    "ended_at": "2026-06-28T03:44:26",
+    "duration_seconds": 144,
+    "end_reason": "client disconnected",
+    "caller_name": "Amit Kumar",
+    "caller_phone": "8789192262",
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": null,
+    "property_type": null,
+    "wants_site_visit": true,
+    "appointment_when": "Tuesday ko 3 baje",
+    "intent": "Site Visit",
+    "sentiment": "Positive",
+    "summary": "Amit Kumar wants to schedule a site visit on Tuesday at 3 PM.",
+    "num_turns": 12,
+    "est_cost_inr": 7.2,
+    "recording": "/api/recordings/8b3c8634e677.wav",
+    "transcript": [
+      {
+        "speaker": "Caller",
+        "text": "11:00 बजे नहीं 3:00 बजे के टाइम में अगर खाली है तो 3:00 बजे के समय बुक कर दीजिए।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Achha, aapka site visit Tuesday ko 3 baje ke liye note kar liya. Aapka naam aur mobile number kya hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "मेरा नाम है अमित कुमार।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Thank you, Amit ji. Aapka mobile number kya hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "मेरा मोबाइल नंबर 8789192262।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapka site visit Tuesday ko 3 baje hai, Amit ji. Humara executive aapko call karke address aur details bhej dega. Koi aur madad chahiye?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "क्या आपके पास address नहीं है exact location ताकि कम से कम हम देख सके कि मेरे घर से कितना दूर का"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Mujhe exact address nahi pata,"
+      },
+      {
+        "speaker": "Caller",
+        "text": "प्लॉट पड़ेगा वो रास्ता मतलब कितना दूर पड़ेगा मेरे घर"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ye detail humara executive aapko call karke bata dega, Amit ji. Koi aur madad chahiye?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "नहीं बस आप call disconnect कर सकते हैं।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Theek hai, Amit ji. Aapka site visit confirm hai. Dhanyawaad, aapka din shubh ho!"
+      }
+    ]
+  },
+  {
+    "id": "29e867f1a759",
+    "started_at": "2026-06-28T04:04:54",
+    "ended_at": "2026-06-28T04:07:53",
+    "duration_seconds": 179,
+    "end_reason": "client disconnected",
+    "caller_name": "Harshit Patel",
+    "caller_phone": "878919662",
+    "budget_min_inr": 500000,
+    "budget_max_inr": null,
+    "budget_mid_inr": 500000.0,
+    "location": "Patna City",
+    "property_type": "2BHK Flat",
+    "wants_site_visit": true,
+    "appointment_when": "Next month 2:00 बजे के आसपास",
+    "intent": "Site Visit",
+    "sentiment": "Positive",
+    "summary": "The customer wants to book a site visit for a 2BHK flat in Patna City.",
+    "num_turns": 24,
+    "est_cost_inr": 8.95,
+    "recording": "/api/recordings/29e867f1a759.wav",
+    "transcript": [
+      {
+        "speaker": "Priya",
+        "text": "Namaste, ji! Main Priya hoon Shree Balaji Properties se. Aap kaise madad kar sakti ho?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "मुझे 1 flat लेना था।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Achha! Aapko kaunsa area mein"
+      },
+      {
+        "speaker": "Caller",
+        "text": "पटना City के side में तो क्या मुसीबत है?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Haan ji, hum Patna City aur aas-paas ke areas mein deal karte hain. Aapka budget kya hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "₹5 लाख के आसपास में मिल सकता है क्या?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ye budget thoda kam hai, lekin exact options humara executive site visit par batayega. Aapko kis size ka flat chahiye?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "2 BHK का"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Theek hai! Aapka site visit book karne ke liye preferred din aur time kya hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "अच्छा पहले एक ये बात बताइए कि मतलब जहां पे वो 2BHK का flat हो उसके अगल बगल में park वगैरह हो तो ज्यादा best रहेगा।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Haan ji, Balaji Heights mein park"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हाँ"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Great! Aapka site visit book karne ke liye preferred din aur time kya hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "पहले आपने बताया नहीं कि park मतलब रहेगा या नहीं रहेगा।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji haan, Balaji Heights mein park hai. Aapka site visit kab karna hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "Next month"
+      },
+      {
+        "speaker": "Caller",
+        "text": "2:00 बजे के आसपास।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapka site visit next month 2 baje ke liye note kar liya. Aapka naam aur mobile number kya hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "मेरा नाम है"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapka mobile number kya hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हर्षित पटेल और मेरा mobile number है"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Thank you, Harshit ji! Aapka"
+      },
+      {
+        "speaker": "Caller",
+        "text": "878919662"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapka site visit next month 2 baje ke liye note kar liya. Humara executive aapko call karke address aur details bhej dega. Koi aur madad chahiye?"
+      }
+    ]
+  },
+  {
+    "id": "3bc8969af059",
+    "started_at": "2026-06-28T04:20:06",
+    "ended_at": "2026-06-28T04:23:14",
+    "duration_seconds": 188,
+    "end_reason": "client disconnected",
+    "caller_name": "Harshtit Patel",
+    "caller_phone": "8789192262",
+    "phone_valid": true,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": null,
+    "property_type": null,
+    "wants_site_visit": true,
+    "appointment_when": "kal 10 baje",
+    "intent": "Site Visit",
+    "sentiment": "Neutral",
+    "summary": "The customer wants to book a site visit appointment for tomorrow at 10 AM.",
+    "num_turns": 16,
+    "est_cost_inr": 9.4,
+    "recording": "/api/recordings/3bc8969af059.wav",
+    "transcript": [
+      {
+        "speaker": "Priya",
+        "text": "Namaste, main Priya hoon Shree Balaji Properties se. Kaise madad kar sakti hoon aapki?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "मुझे 1 appointment बुक करना है, मेरा नाम है हर्षित पटेल और मेरा phone number है 222233."
+      },
+      {
+        "speaker": "Priya",
+        "text": "Harshtit ji, aapka"
+      },
+      {
+        "speaker": "Caller",
+        "text": "और मुझे कल के date में 1 appointment चाहिए।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Harshtit ji, aapka appointment kal ke liye book karne se pehle, kripya apna mobile number dheere-dheere, ek-ek digit karke boliye."
+      },
+      {
+        "speaker": "Caller",
+        "text": "222233"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Harshtit ji, number poora nahi aaya. Ek baar phir dheere se, ek-ek digit boliye."
+      },
+      {
+        "speaker": "Caller",
+        "text": "8789192262"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Chaliye, aapka number hai: aath, saat, aath, nau, ek, do, do, do, chhe, do — sahi hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हां सही है।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Theek hai, Harshtit ji. Aapka site visit kal 10 baje ke liye note kar liya. Humara executive aapko call karke address aur details bhej dega."
+      },
+      {
+        "speaker": "Caller",
+        "text": "अच्छा क्या"
+      },
+      {
+        "speaker": "Caller",
+        "text": "अभी"
+      },
+      {
+        "speaker": "Caller",
+        "text": "किसी human"
+      },
+      {
+        "speaker": "Caller",
+        "text": "Representative से बात कर सकते हैं हम क्या?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Harshtit ji, main sirf appointment aur basic jaankari mein madad kar sakti hoon. Executive aapko call karke zyada details dega."
+      }
+    ]
+  },
+  {
+    "id": "0a9c0f00284a",
+    "started_at": "2026-06-28T12:29:18",
+    "ended_at": "2026-06-28T12:29:53",
+    "duration_seconds": 34,
+    "end_reason": "client disconnected",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": null,
+    "property_type": null,
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "intent": "General Info",
+    "sentiment": "Positive",
+    "summary": "The customer is introducing herself and offering assistance.",
+    "num_turns": 1,
+    "est_cost_inr": 1.7,
+    "recording": "/api/recordings/0a9c0f00284a.wav",
+    "transcript": [
+      {
+        "speaker": "Priya",
+        "text": "Namaste, main Priya hoon Shree Balaji Properties se. Aap kaise hain, kaise madad kar sakti ho?"
+      }
+    ]
+  },
+  {
+    "id": "fc2296879a8e",
+    "started_at": "2026-06-28T12:30:14",
+    "ended_at": "2026-06-28T12:31:19",
+    "duration_seconds": 65,
+    "end_reason": "client disconnected",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": null,
+    "property_type": null,
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "intent": "General Info",
+    "sentiment": "Neutral",
+    "summary": "The customer is seeking general information.",
+    "num_turns": 4,
+    "est_cost_inr": 3.25,
+    "recording": "/api/recordings/fc2296879a8e.wav",
+    "transcript": [
+      {
+        "speaker": "Priya",
+        "text": "Namaste, main Priya hoon Shree Balaji Properties se. Kaise madad kar sakti hoon aapki?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "जा करके पहले से फोट किया हुआ है सब कुछ।"
+      },
+      {
+        "speaker": "Caller",
+        "text": "Natural Voice के साथ"
+      },
+      {
+        "speaker": "Caller",
+        "text": "Okay."
+      }
+    ]
+  },
+  {
+    "id": "55031feabe91",
+    "started_at": "2026-06-28T12:31:24",
+    "ended_at": "2026-06-28T12:35:07",
+    "duration_seconds": 223,
+    "end_reason": "client disconnected",
+    "caller_name": "Mayuresh Kumar",
+    "caller_phone": "8789192262",
+    "phone_valid": true,
+    "budget_min_inr": 1000,
+    "budget_max_inr": 5000,
+    "budget_mid_inr": 3000.0,
+    "location": "Gandhi Maidan",
+    "property_type": "Residential Plot",
+    "wants_site_visit": true,
+    "appointment_when": "Kal 3:00 baje",
+    "intent": "Site Visit",
+    "sentiment": "Positive",
+    "summary": "The customer wants to book a site visit for a plot near Gandhi Maidan.",
+    "num_turns": 34,
+    "est_cost_inr": 11.15,
+    "recording": "/api/recordings/55031feabe91.wav",
+    "transcript": [
+      {
+        "speaker": "Priya",
+        "text": "Namaste, main Priya hoon Shree Balaji Properties se. Aap kaise hain, kaise madad kar sakti ho?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "मुझे 1 plot book करना था गाने मैदान के side में तो मिल सकता है क्या?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Haan ji, hum Gandhi Maidan aur aas-paas ke areas mein deal karte hain. Aapka approximate budget kya hai? Aur aap kis size ka plot chahte hain?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "बजट अभी हमको पता नहीं है, वो तो area देखने के बाद ना बता पाएंगे। तो मतलब area के लिए देखने के लिए क्या करना पड़ेगा कोई कुछ बताते तो"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Theek hai, main aapka site visit book kar deti hoon. Aap kaunsa din aur time prefer karte hain?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "आ"
+      },
+      {
+        "speaker": "Caller",
+        "text": "साइट विजिट आप कल के लिए बुक कर दीजिए।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Kal ke liye site visit book kar deti hoon. Aapko kis time aana hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "आज 3:00 बजे के आसपास हम आना चाहेंगे। 3:00 बजे ठीक रहेगा।"
+      },
+      {
+        "speaker": "Caller",
+        "text": "नहीं तो"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Koi baat nahi, aap kis time par aana chahte hain?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "अच्छा चलिए 3:00 बजे के यहीं time में कर दीजिए।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapka site visit kal 3:00 baje ke liye note kar liya. Aapka naam kya hai, ji?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "मेरा नाम मयुरेश कुमार है।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Shukriya, Mayuresh ji. Aapka mobile number kya hai? Kripya dheere-dheere, ek-ek digit karke boliye."
+      },
+      {
+        "speaker": "Caller",
+        "text": "22226."
+      },
+      {
+        "speaker": "Priya",
+        "text": "Number poora nahi aaya, ek baar phir dheere se ek-ek digit boliye."
+      },
+      {
+        "speaker": "Caller",
+        "text": "8789192262"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aath, saat, aath, nau, ek, do, do, do, chhe, do — sahi hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "जी जी सही है।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapka site visit kal 3:00 baje ke liye confirm ho gaya. Humara executive aapko call karke address aur details bhej dega. Shukriya, Mayuresh ji!"
+      },
+      {
+        "speaker": "Caller",
+        "text": "अच्छा क्या बजट जरूरी है बताना।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji haan, budget batana helpful hoga. Aapka approximate budget kya hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "₹1000"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ye budget thoda kam hai. Aapka budget thoda badha sakte hain kya?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "कितना बढ़ाना पड़ेगा? 5000?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ye detail humara executive aapko call karke bata dega. Aapka budget thoda aur badha dena hoga."
+      },
+      {
+        "speaker": "Caller",
+        "text": "ओके, ठीक है, तो कल कल Executive खुद कॉल कर लेगा या मुझे कॉल करना पड़ेगा?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji haan, humara executive aapko call karega. Aapka appointment confirm hai."
+      },
+      {
+        "speaker": "Caller",
+        "text": "ओके, मेरा जो details है उसको फिर से confirm कर दीजिएगा आप हमको।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapka site visit kal 3:00 baje hai. Mobile number aath, saat, aath, nau, ek, do, do, do, chhe, do. Sahi hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "जी।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Shukriya, Mayuresh ji! Aapka appointment confirm hai. Humara executive aapko call karega."
+      },
+      {
+        "speaker": "Caller",
+        "text": "हां हेलो।"
+      }
+    ]
+  },
+  {
+    "id": "2cb28848acc1",
+    "started_at": "2026-06-28T14:33:12",
+    "ended_at": "2026-06-28T14:34:34",
+    "duration_seconds": 82,
+    "end_reason": "client disconnected",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": 200000,
+    "budget_max_inr": 500000,
+    "budget_mid_inr": 350000.0,
+    "location": "गाने मैदान",
+    "property_type": null,
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "intent": "Price Enquiry",
+    "sentiment": "Neutral",
+    "summary": "The customer is looking for approximate price information for properties around Gane Maidan.",
+    "num_turns": 10,
+    "est_cost_inr": 4.1,
+    "recording": "/api/recordings/2cb28848acc1.wav",
+    "transcript": [
+      {
+        "speaker": "Priya",
+        "text": "Namaste, ji! Main Priya hoon, Shree Balaji Properties se. Kaise madad kar sakti hoon?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "मुझे कल के date में appointment बुक करना है तो आप कर सकती हो क्या?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, aapka appointment kal ke liye book kar deti hoon. Kaunsa area ya property dekhna chahenge?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "वैसे appointment बुक नहीं करना है, सिर्फ आप हमको ये बता दो कि गाने मैदान के आसपास के area का price क्या है।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Mujhe maaf kariye, lekin exact price humara executive hi site visit par batayega. Aap appointment book karna chahenge?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "exact price का कोई issue नहीं है, बस approximate ही बता दूं कि ₹200000 या ₹500000 के आसपास है, मतलब इसके आसपास थोड़ा सा idea मिल जाएगा ताकि हम बाद में"
+      },
+      {
+        "speaker": "Caller",
+        "text": "सोचेंगे उसके बारे में।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Samajh gayi, lekin mujhe approximate price nahi bata sakti. Aap appointment book karna chahenge?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "नहीं यार appointment बुक करके क्या करेंगे पैसा ही नहीं है तो।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Theek hai, samajh gayi. Agar aapko future mein madad chahiye ho, toh zaroor batana."
+      }
+    ]
+  },
+  {
+    "id": "6a0e5605ecb3",
+    "started_at": "2026-06-28T17:17:23",
+    "ended_at": "2026-06-28T17:21:37",
+    "duration_seconds": 253,
+    "end_reason": "client disconnected",
+    "caller_name": "Mayuresh Kumar",
+    "caller_phone": "8789192262",
+    "phone_valid": true,
+    "budget_min_inr": 1800000,
+    "budget_max_inr": null,
+    "budget_mid_inr": 1800000.0,
+    "location": "Khagaul",
+    "property_type": "Residential Plot",
+    "wants_site_visit": true,
+    "appointment_when": "कल 3:00 बजे",
+    "intent": "Site Visit",
+    "source": "Unknown",
+    "sentiment": "Positive",
+    "summary": "The customer wants to schedule a site visit for a residential plot in Khagaul.",
+    "num_turns": 30,
+    "est_cost_inr": 12.65,
+    "recording": "/api/recordings/6a0e5605ecb3.wav",
+    "transcript": [
+      {
+        "speaker": "Priya",
+        "text": "Namaste, ji! Main Priya hoon, Shree Balaji Properties se. Kaise madad kar sakti hoon?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "आपके पास flat खाली है क्या?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, humare paas 2BHK aur 3BHK flats available hain. Aap kis area mein dekh rahe hain?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "आपके पास वैसे किस area में है खाली क्योंकि मुझे दाना पूरे area में चाहिए वैसे हम किसी भी area में लेने के लिए ready हैं तो किस तरफ आपके पास खाली है और क्या दानापुर में available है?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Haan ji, Danapur mein Balaji Greens ke residential plots available hain. Aap site visit book karna chahenge?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "अच्छा बालाजी ग्रील्स का मतलब कुछ view या खासियत भी है उधर क्या?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Balaji Greens mein gated layout, boundary wall, aur wide roads hain. Paani-bijli ready hai. Aap site visit book karna chahenge?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "अब pricing का कुछ आपको idea है कि क्या pricing हो सकता है उधर का?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Exact pricing site visit par humara executive batayega, lekin rates ₹25 lakh se shuru hote hain. Aap site visit book karna chahenge?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "₹25 लाख से शुरू हो रहा है उधर का sign।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji haan, ₹25 lakh"
+      },
+      {
+        "speaker": "Caller",
+        "text": "तो कुछ सस्ता हो सकता है क्या मतलब"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Agar aapko budget kam hai, toh humare paas aur options bhi hain. Aap kis budget mein dekh rahe hain?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "10 लाख के बजट के आसपास में है क्या आपके पास में?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "10 lakh ke budget mein currently koi flats ya plots available nahi hain. Aap thoda aur budget increase kar sakte hain?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "अच्छा मतलब मान लीजिए कि सबसे lowest में कितना आपके पास lowest बजट कितना हो सकता है और किस एरिया में थोड़ा आप बता सकते हैं तो ज्यादा"
+      },
+      {
+        "speaker": "Caller",
+        "text": "बेनिफिशियल होता मेरे को।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Lowest budget ₹18 lakh se shuru hota hai, Khagaul mein Balaji Enclave mein plots available hain. Aap site visit book karna chahenge?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "ठीक है क्या site visit बुक करने के लिए charges लगेंगे?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Nahi ji, site visit bilkul free hai. Aap kaunsa din aur time prefer karte hain?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "कल के दिन site visit कर लेंगे और लगता है 3:00 बजे के आसपास शाम के 3:00 बजे सही रहेगा।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Achha, aapka site visit kal 3 baje ke liye note kar liya. Aapka naam kya hai, ji?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "मेरा नाम है मयूरेश कुमार।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Shukriya, Mayuresh ji. Kripya apna mobile number dheere-dheere, ek-ek digit karke boliye."
+      },
+      {
+        "speaker": "Caller",
+        "text": "8789192262"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aath, saat, aath, nau, ek, do, do, do, chhe, do — sahi hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हां जी सही है।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Shukriya, Mayuresh ji. Aapka site visit kal 3 baje ke liye confirm ho gaya. Hamara executive aapko call karke address aur details bhej dega."
+      },
+      {
+        "speaker": "Caller",
+        "text": "OK, thank you. Thank you for information."
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapka swagat hai, Mayuresh ji! Agar aur kuch chahiye ho, toh zaroor batana. Have a great day!"
+      }
+    ]
+  },
+  {
+    "id": "fd99c0c71e97",
+    "started_at": "2026-06-29T17:08:26",
+    "ended_at": "2026-06-29T17:09:38",
+    "duration_seconds": 72,
+    "end_reason": "client disconnected",
+    "caller_name": "Mayuresh Kumar",
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": 50000,
+    "budget_max_inr": null,
+    "budget_mid_inr": 50000.0,
+    "location": "Gandhi Maidan",
+    "property_type": "Residential Plot",
+    "wants_site_visit": true,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "Site Visit",
+    "source": "Unknown",
+    "sentiment": "Positive",
+    "summary": "The customer wants to book a plot near Gandhi Maidan.",
+    "num_turns": 12,
+    "est_cost_inr": 3.6,
+    "recording": "/api/recordings/fd99c0c71e97.wav",
+    "transcript": [
+      {
+        "speaker": "Caller",
+        "text": "Hello"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste, ji! Main Priya hoon Shree Balaji Properties se. Kaise madad kar sakti hoon aapki?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste, ji! Main Priya hoon, Shree Balaji Properties se. Aap kaise madad kar sakti ho?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "आप मेरे लिए plot book कर सकते हैं"
+      },
+      {
+        "speaker": "Caller",
+        "text": "ठीक है"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aap kis area mein plot dekhna chahte hain? Aur aapka approximate budget kya hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हम मैं Gandhi Maidan के आस पास मैं देखना चाह रहा हूँ plot"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Achha, Gandhi Maidan ke aas-paas plot ke liye aapka budget kya hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "₹50,000"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ye budget thoda kam hai, par site visit book kar sakti hoon. Aapka naam kya hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हाँ मेरा नाम Mayuresh Kumar है।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Shukriya, Mayuresh ji! Kripya apna mobile number dheere-dheere, ek-ek digit karke boliye."
+      }
+    ]
+  },
+  {
+    "id": "01f68af879fb",
+    "started_at": "2026-06-29T17:20:07",
+    "ended_at": "2026-06-29T17:21:31",
+    "duration_seconds": 84,
+    "end_reason": "client disconnected",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": "Danapur, Boring Road",
+    "property_type": "Flat",
+    "wants_site_visit": true,
+    "appointment_when": "parso ke date mein",
+    "appointment_date": "2026-07-01",
+    "appointment_time": "11:00 AM",
+    "intent": "Site Visit",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "The customer wants to book a flat and is inquiring about available options.",
+    "num_turns": 8,
+    "est_cost_inr": 4.2,
+    "recording": "/api/recordings/01f68af879fb.wav",
+    "transcript": [
+      {
+        "speaker": "Priya",
+        "text": "Hmm..."
+      },
+      {
+        "speaker": "Caller",
+        "text": "Hello कौन हो आप कहाँ से बात कर रही हो"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste, main Priya, Shree Balaji Properties se bol rahi hoon, aapko kaise madad kar sakti hoon?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "मुझे 1 flat flat book करना है तो इसके लिए क्या करना पड़ेगा"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapka flat book karne ke liye main aapka appointment kal 11 baje fix kar deti hoon, aapka naam aur mobile number kya hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "अरे तो कल के date में book नहीं करना है हमको परसों के date में करना है और दूसरा बात कि flat कहाँ पर मिल सकता है आपके पास कहाँ पर खाली है"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Theek hai, parso ka date note kar leti hoon, humare paas Danapur aur Boring Road mein flats available hain, aapka budget aur preference kya hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "Hello"
+      }
+    ]
+  },
+  {
+    "id": "729d091478e7",
+    "started_at": "2026-06-29T17:27:53",
+    "ended_at": "2026-06-29T17:28:22",
+    "duration_seconds": 29,
+    "end_reason": "client disconnected",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": null,
+    "property_type": null,
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "General Info",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "The caller is inquiring about the identity of the agent.",
+    "num_turns": 7,
+    "est_cost_inr": 1.45,
+    "recording": "/api/recordings/729d091478e7.wav",
+    "transcript": [
+      {
+        "speaker": "Caller",
+        "text": "हाँ Hello"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste!"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Main Priya hoon, Shree Balaji Properties se. Kaise madad kar sakti hoon?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "Hello"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aap kaise hain? Kaise madad kar sakti hoon?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "कौन है भाई"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Main Priya hoon, Shree Balaji Properties se."
+      }
+    ]
+  },
+  {
+    "id": "e0552f9e358f",
+    "started_at": "2026-06-29T17:35:14",
+    "ended_at": "2026-06-29T17:37:26",
+    "duration_seconds": 132,
+    "end_reason": "client disconnected",
+    "caller_name": "Mayunish Kumar",
+    "caller_phone": "8789192262",
+    "phone_valid": true,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": "Gandhi Maidan",
+    "property_type": null,
+    "wants_site_visit": true,
+    "appointment_when": "kal yaani 30 June, Tuesday",
+    "appointment_date": "2026-06-30",
+    "appointment_time": null,
+    "intent": "Site Visit",
+    "source": "Unknown",
+    "sentiment": "Positive",
+    "summary": "The customer wants to book a site visit for a property in Gandhi Maidan.",
+    "num_turns": 19,
+    "est_cost_inr": 6.6,
+    "recording": "/api/recordings/e0552f9e358f.wav",
+    "transcript": [
+      {
+        "speaker": "Caller",
+        "text": "Hello"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste, ji! Main Priya hoon, Shree Balaji Properties se. Kaise madad kar sakti hoon?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हाँ"
+      },
+      {
+        "speaker": "Caller",
+        "text": "आपने phone किया है तो आप बताओगी कि आपने phone क्यों किया है"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, aapko property ya site visit ke liye madad chahiye kya?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "अच्छा property आपके पास है कहाँ पर available है आप सो मुझे बता दो तो"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Haan ji, humare paas Gandhi Maidan, Kankarbagh, Boring Road, aur Danapur mein properties hain. Aapko kaunsa area chahiye?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "गांधी मैदान में कितना में property मिल रहा है"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Rate location aur size par depend karta hai. Exact price humara executive site visit par batayega. Aap site visit book karna chahenge?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हाँ ठीक है मेरा site visit book कर दीजिए मेरा नाम है नाम चाहिए ना आपको"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji haan, aapka naam bataiye."
+      },
+      {
+        "speaker": "Caller",
+        "text": "मेरा नाम है मयुनीश कुमार"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Shukriya, Mayunish ji! Aapka mobile number bhi chahiye hoga. Kripya apna number dheere-dheere, ek-ek digit karke boliye."
+      },
+      {
+        "speaker": "Caller",
+        "text": "हां 8789192262"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aath, saat, aath, nau, ek, do, do, do, chhe, do — sahi hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "जी सही है"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Theek hai, aapka site visit kal yaani 30 June, Tuesday ko book kar liya hai. Humara executive aapko call karke address aur details bhej dega. Aur koi madad chahiye?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हाँ नहीं बस इतना ही Thank you"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapka swagat hai, Mayunish ji! Aapka din shubh ho!"
+      }
+    ]
+  },
+  {
+    "id": "3fc2db484da8",
+    "started_at": "2026-06-29T17:57:45",
+    "ended_at": "2026-06-29T17:57:58",
+    "duration_seconds": 12,
+    "end_reason": "client disconnected",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": null,
+    "property_type": null,
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": null,
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "The customer is initiating a conversation.",
+    "num_turns": 2,
+    "est_cost_inr": 0.6,
+    "recording": "/api/recordings/3fc2db484da8.wav",
+    "transcript": [
+      {
+        "speaker": "Caller",
+        "text": "Hello तो"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हाँ हाँ"
+      }
+    ]
+  },
+  {
+    "id": "c1210024af08",
+    "started_at": "2026-06-29T18:11:05",
+    "ended_at": "2026-06-29T18:11:55",
+    "duration_seconds": 50,
+    "end_reason": "client disconnected",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": null,
+    "property_type": null,
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": null,
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "The customer is currently thinking.",
+    "num_turns": 2,
+    "est_cost_inr": 2.5,
+    "recording": "/api/recordings/c1210024af08.wav",
+    "transcript": [
+      {
+        "speaker": "Priya",
+        "text": "Hmm..."
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ek second..."
+      }
+    ]
+  },
+  {
+    "id": "f8098ff6a6ec",
+    "started_at": "2026-06-29T18:18:05",
+    "ended_at": "2026-06-29T18:18:52",
+    "duration_seconds": 46,
+    "end_reason": "client disconnected",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": "Patna",
+    "property_type": null,
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "General Info",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "The customer is inquiring about assistance from Shree Balaji Properties.",
+    "num_turns": 8,
+    "est_cost_inr": 2.3,
+    "recording": "/api/recordings/f8098ff6a6ec.wav",
+    "transcript": [
+      {
+        "speaker": "Priya",
+        "text": "Hmm..."
+      },
+      {
+        "speaker": "Caller",
+        "text": "Hello आवाज़ आ रही है"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste, ji! Main Priya hoon, Shree Balaji Properties se. Kaise madad kar sakti hoon?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हाँ"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapko kya jaanana"
+      },
+      {
+        "speaker": "Caller",
+        "text": "आप कहाँ से"
+      },
+      {
+        "speaker": "Caller",
+        "text": "आप कहाँ से बात कर रही है"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Main Patna se, Shree Balaji Properties se baat kar rahi hoon. Aapko kaise madad kar sakti hoon?"
+      }
+    ]
+  },
+  {
+    "id": "ea90f0f6c919",
+    "started_at": "2026-06-29T18:21:21",
+    "ended_at": "2026-06-29T18:21:53",
+    "duration_seconds": 32,
+    "end_reason": "client disconnected",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": null,
+    "property_type": null,
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "General Info",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "The customer is seeking information about properties.",
+    "num_turns": 6,
+    "est_cost_inr": 1.6,
+    "recording": "/api/recordings/ea90f0f6c919.wav",
+    "transcript": [
+      {
+        "speaker": "Priya",
+        "text": "Namaste,"
+      },
+      {
+        "speaker": "Caller",
+        "text": "Hello"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste, ji! Main Priya hoon, Shree Balaji Properties se. Kaise madad kar sakti hoon?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हाँ call आपने किया है तो आप बताओ कि आप कैसे मदद कर सकती हो मेरी"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, aapko property ya plot ke liye information chahiye? Kaunsa area ya type ka property chahiye aapko?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "Good Thank You Bye"
+      }
+    ]
+  },
+  {
+    "id": "dc8217e803c7",
+    "started_at": "2026-06-29T18:28:14",
+    "ended_at": "2026-06-29T18:29:02",
+    "duration_seconds": 48,
+    "end_reason": "client disconnected",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": null,
+    "property_type": null,
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "General Info",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "The customer is inquiring about property information.",
+    "num_turns": 8,
+    "est_cost_inr": 2.4,
+    "recording": "/api/recordings/dc8217e803c7.wav",
+    "transcript": [
+      {
+        "speaker": "Priya",
+        "text": "Namaste! Main Priya bol rahi hoon, Shree Balaji Properties se. Kaise madad kar sakti hoon?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "Hello"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste!"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste! Aap kaise hain? Kaise madad kar sakti hoon?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "आप कौन हैं आप कहाँ से बोल रही हो"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Main Priya hoon, Shree Balaji Properties se Patna se bol rahi hoon. Aap kaise hain?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "अच्छा ठीक है call connect करो"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Mujhe call connect karne ki facility nahi hai. Aapko property ke baare mein koi sawaal hai? Main madad kar sakti hoon."
+      }
+    ]
+  },
+  {
+    "id": "bc4b8d56371c",
+    "started_at": "2026-06-29T18:32:26",
+    "ended_at": "2026-06-29T18:33:01",
+    "duration_seconds": 34,
+    "end_reason": "client disconnected",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": null,
+    "property_type": null,
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "General Info",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "The customer is seeking assistance.",
+    "num_turns": 6,
+    "est_cost_inr": 1.7,
+    "recording": "/api/recordings/bc4b8d56371c.wav",
+    "transcript": [
+      {
+        "speaker": "Priya",
+        "text": "Namaste! Main Priya bol rahi hoon, Shree Balaji Properties se. Kaise madad kar sakti hoon?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Hmm..."
+      },
+      {
+        "speaker": "Caller",
+        "text": "हम बोलना ज़रूरी है"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, aap kya kehna chahte hain?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "थोड़ा सा तुमको सही करना पड़ेगा तुम्हारा angle ढीला है"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Mujhe maaf kariye, aapko kis cheez ki madad chahiye?"
+      }
+    ]
+  },
+  {
+    "id": "085f1cc18e10",
+    "started_at": "2026-06-29T18:46:16",
+    "ended_at": "2026-06-29T18:47:02",
+    "duration_seconds": 46,
+    "end_reason": "client disconnected",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": null,
+    "property_type": null,
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "General Info",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "The customer does not need any information at the moment.",
+    "num_turns": 11,
+    "est_cost_inr": 2.3,
+    "recording": "/api/recordings/085f1cc18e10.wav",
+    "transcript": [
+      {
+        "speaker": "Priya",
+        "text": "Namaste! Main Priya bol rahi hoon, Shree Balaji Properties se. Kaise madad kar sakti hoon?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हाँ Hello"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Hello! Aap kaise hain? Kya main aapki madad kar"
+      },
+      {
+        "speaker": "Caller",
+        "text": "आप कहाँ"
+      },
+      {
+        "speaker": "Priya",
+        "text": "sakti"
+      },
+      {
+        "speaker": "Caller",
+        "text": "Hello"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste! Kaise hain aap? Kya main aapki madad kar sakti hoon?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "आप कहाँ से बात कर रही हो"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Main Shree Balaji Properties se Patna se baat kar rahi hoon. Aapko kya jaanana hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "Okay मुझे कुछ नहीं जानना है अब Good to go आप रखते हैं"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Theek hai, aapka din shubh ho! Agar kabhi madad chahiye ho, toh zaroor call kariyega."
+      }
+    ]
+  },
+  {
+    "id": "37a581dab3ea",
+    "started_at": "2026-06-29T18:52:28",
+    "ended_at": "2026-06-29T18:52:56",
+    "duration_seconds": 27,
+    "end_reason": "client disconnected",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": null,
+    "property_type": null,
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "General Info",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "The customer is reaching out for general information.",
+    "num_turns": 2,
+    "est_cost_inr": 1.35,
+    "recording": "/api/recordings/37a581dab3ea.wav",
+    "transcript": [
+      {
+        "speaker": "Priya",
+        "text": "Namaste! Main Priya bol rahi hoon, Shree Balaji Properties se. Kaise madad kar sakti hoon?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Hmm..."
+      }
+    ]
+  },
+  {
+    "id": "75bdba876acd",
+    "started_at": "2026-06-29T18:54:50",
+    "ended_at": "2026-06-29T18:55:07",
+    "duration_seconds": 16,
+    "end_reason": "client disconnected",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": null,
+    "property_type": null,
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "General Info",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "Priya is reaching out for assistance.",
+    "num_turns": 3,
+    "est_cost_inr": 0.8,
+    "recording": "/api/recordings/75bdba876acd.wav",
+    "transcript": [
+      {
+        "speaker": "Priya",
+        "text": "Namaste! Main Priya bol rahi hoon, Shree Balaji Properties se. Kaise madad kar sakti hoon?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste!"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Hmm..."
+      }
+    ]
+  },
+  {
+    "id": "347e938c20b3",
+    "started_at": "2026-06-29T18:58:27",
+    "ended_at": "2026-06-29T18:58:50",
+    "duration_seconds": 23,
+    "end_reason": "client disconnected",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": null,
+    "property_type": null,
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "General Info",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "Priya is reaching out for assistance from Shree Balaji Properties.",
+    "num_turns": 4,
+    "est_cost_inr": 1.15,
+    "recording": "/api/recordings/347e938c20b3.wav",
+    "transcript": [
+      {
+        "speaker": "Priya",
+        "text": "Namaste! Main Priya bol rahi hoon, Shree Balaji Properties se. Kaise madad kar sakti hoon?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste!"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Hmm..."
+      },
+      {
+        "speaker": "Caller",
+        "text": "Hello"
+      }
+    ]
+  },
+  {
+    "id": "8de988adf955",
+    "started_at": "2026-06-29T19:02:09",
+    "ended_at": "2026-06-29T19:02:39",
+    "duration_seconds": 29,
+    "end_reason": "client disconnected",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": null,
+    "property_type": null,
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "General Info",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "The customer is seeking assistance with their query.",
+    "num_turns": 4,
+    "est_cost_inr": 1.45,
+    "recording": "/api/recordings/8de988adf955.wav",
+    "transcript": [
+      {
+        "speaker": "Caller",
+        "text": "Hello"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste, ji! Main Priya hoon, Shree Balaji Properties se. Kaise madad kar sakti hoon?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "यह starting का कुछ सही नहीं किया जा सकता है"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, aapka kya sawaal hai? Main madad karne ke liye yahan hoon."
+      }
+    ]
+  },
+  {
+    "id": "77f61ef6daa1",
+    "started_at": "2026-06-29T19:06:21",
+    "ended_at": "2026-06-29T19:06:57",
+    "duration_seconds": 35,
+    "end_reason": "client disconnected",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": null,
+    "property_type": null,
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "General Info",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "The customer is inquiring about residential plots and flats.",
+    "num_turns": 4,
+    "est_cost_inr": 1.75,
+    "recording": "/api/recordings/77f61ef6daa1.wav",
+    "transcript": [
+      {
+        "speaker": "Caller",
+        "text": "Hello"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste, ji! Main Priya hoon, Shree Balaji Properties se. Kaise madad kar sakti hoon?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "किस तरीके से तुम मेरी help कर सकती हो"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Main aapko residential plots aur flats ke baare mein information de sakti hoon, aur site visit book kar sakti hoon. Aapki kya zaroorat hai?"
+      }
+    ]
+  },
+  {
+    "id": "f608e9e3d0c9",
+    "started_at": "2026-06-29T19:08:33",
+    "ended_at": "2026-06-29T19:12:04",
+    "duration_seconds": 211,
+    "end_reason": "client disconnected",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": 10000,
+    "budget_max_inr": null,
+    "budget_mid_inr": 10000.0,
+    "location": "Kankarbagh",
+    "property_type": "Flat",
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "Site Visit",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "The customer is looking for a flat for rent in Kankarbagh with a budget of ₹10,000.",
+    "num_turns": 46,
+    "est_cost_inr": 10.55,
+    "recording": "/api/recordings/f608e9e3d0c9.wav",
+    "transcript": [
+      {
+        "speaker": "Caller",
+        "text": "Hello"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste, ji! Main Priya hoon, Shree Balaji Properties se. Kaise madad kar sakti hoon?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "जी आप कहाँ से कुछ चाहिए"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapko kya chahiye, ji? Koi specific property ya area hai jiske baare mein jaan na chahte hain?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "तो आप कहाँ दे देंगे कहाँ कहाँ कौन कौन के शहर में"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Hum Patna aur aas-paas ke areas mein deal karte hain, jaise Gandhi Maidan, Kankarbagh, Boring Road, aur Danapur. Aapko kaunsa area chahiye?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "कौन का आवाज"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Mujhe aapka sawaal samajh nahi aaya. Kya aap thoda aur clear bata sakte hain?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हाँ जी कौन के बाद"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Kya aap mujhe bata sakte hain ki aapko kaunsi property chahiye? Flat ya plot?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "या"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Kya aap mujhe bata sakte hain ki aapko flat ya plot chahiye? Aur kis area mein?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हाँ जी हाँ flat चाहिए rent पे हल्दी वाले"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Kya aapko kisi specific area mein flat chahiye, jaise Boring Road ya Kankarbagh?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "Kankar भाऊ"
+      },
+      {
+        "speaker": "Caller",
+        "text": "कौन सा भाव"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हाँ"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Kya aap mujhe apna approximate"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हाँ जी"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Kya aap mujhe apna approximate budget bata sakte hain?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हम्म"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapka"
+      },
+      {
+        "speaker": "Caller",
+        "text": "तो हम लोग भी हैं"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Kya aap mujhe apna budget"
+      },
+      {
+        "speaker": "Caller",
+        "text": "बहुत खूब है।"
+      },
+      {
+        "speaker": "Caller",
+        "text": "धन्यवाद। 10,000"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapka budget ₹10,000 hai, theek hai. Kya aap site visit book karna chahenge? Kaunsa din aur time aapke liye theek rahega?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "कभी सुबह नाम जी"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Kya aap mujhe apna naam aur mobile number de sakte hain site visit ke liye?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "बोल रहा हूँ"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Kripya apna naam bataiye, ji."
+      },
+      {
+        "speaker": "Caller",
+        "text": "बोले"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Kya aap apna naam dheere-dheere bol sakte hain?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "और वह ठीक है"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Mujhe aapka naam samajh nahi aaya. Kripya apna naam dheere-dheere boliye."
+      },
+      {
+        "speaker": "Caller",
+        "text": "12"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapka naam nahi samajh aaya. Kripya apna naam dheere-dheere, ek-ek digit karke boliye."
+      },
+      {
+        "speaker": "Caller",
+        "text": "हाँ हाँ"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapka naam kya hai, ji? Kripya dheere-dheere batayein."
+      },
+      {
+        "speaker": "Caller",
+        "text": "यह और नाम है यह और"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Mujhe aapka naam samajh nahi aaya. Kripya apna naam ek baar phir se boliye."
+      },
+      {
+        "speaker": "Caller",
+        "text": "और"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Kya aap apna naam bata sakte hain, ji?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हाँ भैया"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Kya aap apna naam bata sakte hain?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "बस आया तो"
+      }
+    ]
+  },
+  {
+    "id": "1a38fdb032c3",
+    "started_at": "2026-06-29T19:21:23",
+    "ended_at": "2026-06-29T19:21:58",
+    "duration_seconds": 34,
+    "end_reason": "client disconnected",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": null,
+    "property_type": null,
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "General Info",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "The customer is engaging in a conversation for assistance.",
+    "num_turns": 6,
+    "est_cost_inr": 1.7,
+    "recording": "/api/recordings/1a38fdb032c3.wav",
+    "transcript": [
+      {
+        "speaker": "Caller",
+        "text": "Hello"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste, ji! Main Priya hoon, Shree Balaji Properties se. Kaise madad kar sakti hoon?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हाँ हाँ हाँ हाँ हाँ हाँ हाँ हाँ हाँ हाँ"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, aapko"
+      },
+      {
+        "speaker": "Caller",
+        "text": "पर से बोलो।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste,"
+      }
+    ]
+  },
+  {
+    "id": "97b11333f98d",
+    "started_at": "2026-06-29T21:02:04",
+    "ended_at": "2026-06-29T21:02:35",
+    "duration_seconds": 31,
+    "end_reason": "client disconnected",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": null,
+    "property_type": null,
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "General Info",
+    "source": "Unknown",
+    "sentiment": "Negative",
+    "summary": "The customer does not want to receive calls at the moment.",
+    "num_turns": 6,
+    "est_cost_inr": 1.55,
+    "recording": "/api/recordings/97b11333f98d.wav",
+    "transcript": [
+      {
+        "speaker": "Caller",
+        "text": "मुझे बाद में काम है कृपया करके अभी call ना करें"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste, ji!"
+      },
+      {
+        "speaker": "Caller",
+        "text": "Hello"
+      },
+      {
+        "speaker": "Caller",
+        "text": "फिर से बोलेगी तो समझ के हम बोल रहे हैं मुझे बाद में काम है अभी call ना करें"
+      },
+      {
+        "speaker": "Caller",
+        "text": "अपने मालिक को समझा दे कि थोड़ा देर बाद call करें"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, aapka message samajh gayi hoon. Aapko call nahi karenge. Dhanyawaad!"
+      }
+    ]
+  },
+  {
+    "id": "911cf657e72b",
+    "started_at": "2026-07-01T21:13:31",
+    "ended_at": "2026-07-01T21:14:14",
+    "duration_seconds": 43,
+    "end_reason": "conversation complete",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": null,
+    "property_type": null,
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "General Info",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "The customer does not require any assistance.",
+    "num_turns": 7,
+    "est_cost_inr": 2.15,
+    "recording": "/api/recordings/911cf657e72b.wav",
+    "transcript": [
+      {
+        "speaker": "Priya",
+        "text": "Hmm..."
+      },
+      {
+        "speaker": "Caller",
+        "text": "Hello"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste, ji!"
+      },
+      {
+        "speaker": "Caller",
+        "text": "बस इतना"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Kya main aapki kisi tarah se madad kar sakti hoon?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "नहीं बस इतना ही Thank You"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Theek hai, dhanyavaad! Aapka din shubh ho."
+      }
+    ]
+  },
+  {
+    "id": "663dcc783716",
+    "started_at": "2026-07-03T07:13:39",
+    "ended_at": "2026-07-03T07:16:32",
+    "duration_seconds": 173,
+    "end_reason": "idle timeout",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": "Boring Road",
+    "property_type": "3BHK Flat",
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "Price Enquiry",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "Customer is interested in 3BHK flats on Boring Road and wants detailed information.",
+    "num_turns": 19,
+    "est_cost_inr": 8.65,
+    "recording": "/api/recordings/663dcc783716.wav",
+    "transcript": [
+      {
+        "speaker": "Caller",
+        "text": "Hello"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste! Priya bol rahi hoon, Shree Balaji Properties se. Kaise madad kar sakti hoon aapki?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "आप कौन हो, कहां से बोल रही हो?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Main Priya hoon, Patna se, Shree Balaji Properties mein front desk pe hoon. Aapka kya kaam hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "मुझे बुक करना है flat बुक हो सकता है।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, flat ke liye area aur size bataiye, main site visit ke liye appointment fix kar deti hoon."
+      },
+      {
+        "speaker": "Caller",
+        "text": "अरे appointment नहीं लेना है। Netbook करना है।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Maaf, hum sirf site visit aur basic info mein madad kar sakte hain."
+      },
+      {
+        "speaker": "Caller",
+        "text": "मतलब आप काम नहीं कर सकती हैं वो जरूरी जो है।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, sirf site visit aur appointment ke liye hi hum madad kar sakte hain."
+      },
+      {
+        "speaker": "Caller",
+        "text": "कहां का आप"
+      },
+      {
+        "speaker": "Caller",
+        "text": "प्रॉपर्टी कहां-कहां पे है?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Hum Patna ke Gandhi Maidan, Kankarbagh, Boring Road, aur Danapur mein property deal karte hain."
+      },
+      {
+        "speaker": "Caller",
+        "text": "बोरिंग लोड में क्या है आपके पास?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Boring Road mein humare paas Sky Residency 3BHK flats available hain, price ₹52 lakh se shuru."
+      },
+      {
+        "speaker": "Caller",
+        "text": "मतलब थोड़ा और detail में बताते हैं उसको।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Sorry, executive aapko call karke detail batayega."
+      },
+      {
+        "speaker": "Caller",
+        "text": "क्यों आप नहीं बता सकते हो?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Main sirf basic info de sakti hoon, detailed ke liye executive se baat karni padegi."
+      }
+    ]
+  },
+  {
+    "id": "c1656cad83d6",
+    "started_at": "2026-07-03T07:26:13",
+    "ended_at": "2026-07-03T07:28:06",
+    "duration_seconds": 112,
+    "end_reason": "idle timeout",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": null,
+    "property_type": null,
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "Boat Booking",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "Customer wants to book a boat but the agent clarifies they only handle property bookings.",
+    "num_turns": 14,
+    "est_cost_inr": 5.6,
+    "recording": "/api/recordings/c1656cad83d6.wav",
+    "transcript": [
+      {
+        "speaker": "Caller",
+        "text": "हेलो मेरी आवाज आ रही है क्या"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, hello! Priya bol rahi hoon Shree Balaji Properties se. Kaise madad kar sakti hoon aapki?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "कहां से बोल रही हो आप?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Main Patna se bol rahi hoon, Maurya Tower, Boring Road se. Aapka kya kaam hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "मौर्य टावर बोरिंग रोड में कब से आ गया है?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, humara office 2nd Floor, Maurya Tower, Boring Road, Patna mein hai. Aaj se 12 saal se chal raha hai."
+      },
+      {
+        "speaker": "Caller",
+        "text": "यह लगातार चल रहा है कि कोई दिक्कत भी हो रही है।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Achha, aapko koi madad chahiye toh bataiye, main aapki help karungi."
+      },
+      {
+        "speaker": "Caller",
+        "text": "मुझे बुक करना था। Board."
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, aap kis property ke liye site visit ya appointment chahte hain?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "साइट विजिट के लिए नहीं मुझे boat बुक करना था।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Maaf kijiye, hum sirf property bookings aur site visits mein madad karte hain."
+      },
+      {
+        "speaker": "Caller",
+        "text": "क्यों, boat बुक करने में क्या दिक्कत है भई?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, humare paas boat booking ki facility nahi hai, sirf property related hi madad kar sakte hain."
+      }
+    ]
+  },
+  {
+    "id": "d601fa87898d",
+    "started_at": "2026-07-03T07:29:12",
+    "ended_at": "2026-07-03T07:30:44",
+    "duration_seconds": 91,
+    "end_reason": "idle timeout",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": "Patna",
+    "property_type": "Flat / Residential Plot",
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "Price Enquiry",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "Customer is interested in selling property in Patna.",
+    "num_turns": 12,
+    "est_cost_inr": 4.55,
+    "recording": "/api/recordings/d601fa87898d.wav",
+    "transcript": [
+      {
+        "speaker": "Caller",
+        "text": "हेलो कोई online है"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste, main Priya hoon Shree Balaji Properties se. Kaise madad kar sakti hoon aapki?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "किस तरीके से मदद कर सकती हूं आपको वो बताओ।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, aapko residential plots ya flats mein interested ho toh batao, main details bataungi."
+      },
+      {
+        "speaker": "Caller",
+        "text": "अच्छा आपके पास flat और residence है वो आप खरीद बिक्री करती हो?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Haan ji, hum flats aur residential plots ki buying aur selling karte hain Patna mein."
+      },
+      {
+        "speaker": "Caller",
+        "text": "मतलब आप खरीदते भी हो।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji haan, hum property bechte bhi hain aur buyers ko connect karte hain."
+      },
+      {
+        "speaker": "Caller",
+        "text": "तो हम अगर आपको sell करना चाहे तो आप कर सकते हो।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, aapka property humare paas bechne ke"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हाँ"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Theek hai, aapka property ke details bata sakti hoon?"
+      }
+    ]
+  },
+  {
+    "id": "9e0f9f7d89c1",
+    "started_at": "2026-07-03T07:31:46",
+    "ended_at": "2026-07-03T07:33:43",
+    "duration_seconds": 117,
+    "end_reason": "idle timeout",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": null,
+    "property_type": null,
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "General Info",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "Customer inquires about property details and official documents.",
+    "num_turns": 12,
+    "est_cost_inr": 5.85,
+    "recording": "/api/recordings/9e0f9f7d89c1.wav",
+    "transcript": [
+      {
+        "speaker": "Caller",
+        "text": "पहले मुझे ये बताओ कि आपके पास property के details की access है?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste ji, main Priya hoon Shree Balaji Properties se. Main sirf basic info de sakti hoon, details ke liye executive call karega. Kaise madad kar sakti hoon?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "मतलब आपको पता है कि property कहां-कहां पे है आपकी?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji haan, hum Gandhi Maidan, Kankarbagh, Boring Road, Danapur jaise areas mein deal karte hain. Aur koi specific area poochna hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "इसके लिए क्या आप Google सी Taxes कर रहे हो?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji nahi, hum sirf property buying aur selling mein help karte hain, taxes ke liye executive se contact kariye."
+      },
+      {
+        "speaker": "Caller",
+        "text": "अरे taxes नहीं पूछ रहे हैं। तुम जो मुझे जानकारी दे रही हो क्या Google Sheet से access करके दे रही हो जानकारी"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji nahi, main sirf company ke official data se hi bata sakti hoon, Google Sheet se nahi."
+      },
+      {
+        "speaker": "Caller",
+        "text": "ऑफिशियल letter तुम्हारे पास कहां है सो बताओ।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, official documents ke liye aapko executive se contact karna padega."
+      },
+      {
+        "speaker": "Caller",
+        "text": "आज कोई call आया है?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, main yahan sirf aapki madad ke liye hoon, call record nahi de sakti."
+      }
+    ]
+  },
+  {
+    "id": "1a06be4f8fbb",
+    "started_at": "2026-07-03T07:42:38",
+    "ended_at": "2026-07-03T07:43:51",
+    "duration_seconds": 73,
+    "end_reason": "idle timeout",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": 2500000,
+    "budget_max_inr": null,
+    "budget_mid_inr": 2500000.0,
+    "location": "Danapur",
+    "property_type": "Residential Plot",
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "Price Enquiry",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "Customer inquires about property options and price in Danapur.",
+    "num_turns": 6,
+    "est_cost_inr": 3.65,
+    "recording": "/api/recordings/1a06be4f8fbb.wav",
+    "transcript": [
+      {
+        "speaker": "Caller",
+        "text": "हां हेलो"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste, main Priya hoon Shree Balaji Properties se. Kaise madad kar sakti hoon aapki?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "किस तरीके से मदद कर सकती हो? सो बताओ।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapko property ke options, site visit ya details chahiye?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हमको property के बारे में बताओ, property का options दो।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, hamare paas Danapur mein Balaji Greens hai, 1 se 5 katha plot, shuru ₹25 lakh."
+      }
+    ]
+  },
+  {
+    "id": "557357192527",
+    "started_at": "2026-07-03T07:44:06",
+    "ended_at": "2026-07-03T07:46:03",
+    "duration_seconds": 116,
+    "end_reason": "idle timeout",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": "Buddha Colony",
+    "property_type": null,
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "General Info",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "Customer inquired about property details in Buddha Colony but did not specify further.",
+    "num_turns": 14,
+    "est_cost_inr": 5.8,
+    "recording": "/api/recordings/557357192527.wav",
+    "transcript": [
+      {
+        "speaker": "Caller",
+        "text": "आप कौन हो?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Main Priya hoon, Shree Balaji Properties se. Kaise madad kar sakti hoon aapki?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "आप मेरी मदद कर सकती हो property के बारे में बता के।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji bilkul, aapko kis area ya project mein interest hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "अरे तुमको ना पता होगा कि क्या बताना है"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Main sirf basic info de sakti hoon, executive aapko details batayega."
+      },
+      {
+        "speaker": "Caller",
+        "text": "मतलब basic detail मतलब basic number basic क्या"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Number dheere, ek-ek digit karke boliye, main aapki madad karungi."
+      },
+      {
+        "speaker": "Caller",
+        "text": "अरे हमको नहीं नंबर देना है अभी।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Theek hai, aapko kis property ke baare mein jaankari chahiye?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हमको तुम ही बताओ कहां का property है कोई अच्छा सा।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapko Patna ke area mein koi flat ya plot chahiye?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "बुद्धा कोलोनी के area में।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Sorry, Buddha Colony ke area ki details humare paas nahi hain. Executive aapko call karega."
+      }
+    ]
+  },
+  {
+    "id": "995a1d154f7d",
+    "started_at": "2026-07-03T07:56:34",
+    "ended_at": "2026-07-03T08:01:12",
+    "duration_seconds": 278,
+    "end_reason": "idle timeout",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": 1000000,
+    "budget_max_inr": 1000000,
+    "budget_mid_inr": 1000000.0,
+    "location": "Khagaul",
+    "property_type": "Residential Plot",
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "Price Enquiry",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "Customer inquires about property options around ₹10 lakh in Khagaul.",
+    "num_turns": 49,
+    "est_cost_inr": 13.9,
+    "recording": "/api/recordings/995a1d154f7d.wav",
+    "transcript": [
+      {
+        "speaker": "Caller",
+        "text": "हेलो, मेरी आवाज आ रही है?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, bilkul, aapki awaaz clear hai. Main Priya hoon Shree Balaji Properties se, aapki kaise madad kar sakti hoon?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "किस तरीके से मदद कर सकती हो उसको बताओ।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapko property ke options, site visit ya appointment book karne mein madad kar sakti hoon."
+      },
+      {
+        "speaker": "Caller",
+        "text": "प्रॉपर्टी के option मतलब जैसे"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Gandhi Maidan, Kankarbagh, Boring Road ke flats ya plots ki jaankari de sakti hoon."
+      },
+      {
+        "speaker": "Caller",
+        "text": "अच्छा माल नहीं खरीदना है तो?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Koi baat nahi, sirf information chahiye toh bhi bata sakti hoon."
+      },
+      {
+        "speaker": "Caller",
+        "text": "OK আর कितना रुपैया लगेगा ये सब कुछ बता सकती हो आपको"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Exact price site visit ke baad hi pata chalega, main sirf rough idea de sakti hoon."
+      },
+      {
+        "speaker": "Caller",
+        "text": "अच्छा हां ठीक है रख idea ही तो।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Bilkul, aapka budget kya hai, approximate bata sakte ho?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "मतलब ₹10 लाख के आसपास है।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapka budget ₹10 lakh ke aaspaas hai, toh Balaji Enclave mein options hain."
+      },
+      {
+        "speaker": "Caller",
+        "text": "बालाजी एलक्लेव कहां पर है?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Khagaul mein hai, highway ke paas, investment ke liye bhi achha hai."
+      },
+      {
+        "speaker": "Caller",
+        "text": "मतलब ये plot है या फ्लैट है।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ye dono hi hai, Balaji Enclave mein residential plots bhi hain."
+      },
+      {
+        "speaker": "Caller",
+        "text": "अब flat कितना तरह का है?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Flat nahi, sirf plots hain Balaji Enclave mein."
+      },
+      {
+        "speaker": "Caller",
+        "text": "अच्छा flat नहीं है।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, haan, flat ke liye Balaji Heights hai Bailey Road par."
+      },
+      {
+        "speaker": "Caller",
+        "text": "अभी तो तुम बोली कि flat है 3 BHK बालाजी Enclave में।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Maaf, flat nahi, Balaji Heights mein 2BHK aur 3BHK flats hain."
+      },
+      {
+        "speaker": "Caller",
+        "text": "Hello"
+      },
+      {
+        "speaker": "Caller",
+        "text": "अच्छा Avenger देखिए आप।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, aapka naam kya hai? Main Priya hoon, Shree Balaji Properties. Kaise madad kar"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हम्म"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, bataiye kaise madad kar sakti hoon aapki?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "बोले कि Avengers देखी हो।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, main sirf property related information de sakti hoon. Aapko kya chahiye?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji..."
+      },
+      {
+        "speaker": "Priya",
+        "text": "Hmm..."
+      },
+      {
+        "speaker": "Priya",
+        "text": "Achha..."
+      },
+      {
+        "speaker": "Caller",
+        "text": "अभी बोल रही है।"
+      },
+      {
+        "speaker": "Caller",
+        "text": "मैंने देखा है आओ।"
+      },
+      {
+        "speaker": "Caller",
+        "text": "कितना केला है ₹10 आज"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, aapka naam"
+      },
+      {
+        "speaker": "Caller",
+        "text": "साख लगा मुझे"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji,"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हाँ हाँ"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Kripya"
+      },
+      {
+        "speaker": "Caller",
+        "text": "कौन आ?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Main Priya, Shree"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हाँ"
+      },
+      {
+        "speaker": "Caller",
+        "text": "नहीं लोग"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Kaise madad kar sakti hoon aapki?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "Thank you"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapka din shubh ho, koi zaroorat ho toh bataiye."
+      }
+    ]
+  },
+  {
+    "id": "bceb2cb8381b",
+    "started_at": "2026-07-03T08:01:59",
+    "ended_at": "2026-07-03T08:05:23",
+    "duration_seconds": 204,
+    "end_reason": "idle timeout",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": "Gandhi Maidan",
+    "property_type": "Flat",
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "Price Enquiry",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "Customer is interested in booking a flat near Gandhi Maidan and is asking for options.",
+    "num_turns": 18,
+    "est_cost_inr": 10.2,
+    "recording": "/api/recordings/bceb2cb8381b.wav",
+    "transcript": [
+      {
+        "speaker": "Caller",
+        "text": "Hello"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste! Main Priya hoon Shree Balaji Properties se, kaise madad kar sakti hoon aapki?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "मुझे flat बुक करना है।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Achha, aapka preferred area aur flat size kya hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "कांधे मैदान के तरफ मुझे book करना है।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Theek hai, Kankarbagh area mein flats ke options bata sakti hoon. Size aur budget kya hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "अरे हम गाने में ना पूछो तुम कंकर बाग जा रही हो।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, toh aap Kankarbagh ke paas hi flat dekh rahe hain? Size aur budget batao, main help karti hoon."
+      },
+      {
+        "speaker": "Caller",
+        "text": "अरे हम गांधी मैदान के बारे में बोल रहे हैं तुम कंकर बाग बोल रही हो।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Maaf kijiye, Gandhi Maidan ke paas flats ke options bata deti hoon. Size aur budget kya hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "hmm"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapka naam aur mobile number bata sakte ho? Site visit ke liye appointment fix karte hain."
+      },
+      {
+        "speaker": "Caller",
+        "text": "नहीं नहीं"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Number dheere-dheere, ek-ek digit boliye, main aapki madad karungi."
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji..."
+      },
+      {
+        "speaker": "Caller",
+        "text": "हाँ"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Hmm..."
+      },
+      {
+        "speaker": "Priya",
+        "text": "Kripya apna number dheere, ek-ek digit karke boliye."
+      }
+    ]
+  },
+  {
+    "id": "2271dbdfe828",
+    "started_at": "2026-07-04T02:55:23",
+    "ended_at": "2026-07-04T02:56:53",
+    "duration_seconds": 89,
+    "end_reason": "client disconnected",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": "Boring Road, Danapur",
+    "property_type": "3BHK Flat",
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "General Info",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "The customer is inquiring about 3BHK flat availability in Boring Road and Danapur.",
+    "num_turns": 11,
+    "est_cost_inr": 4.45,
+    "recording": "/api/recordings/2271dbdfe828.wav",
+    "transcript": [
+      {
+        "speaker": "Caller",
+        "text": "हां hello आप कहां से बात कर रहे हैं?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste, main Priya hoon Shree Balaji Properties, Patna se, main aapki kaise madad kar sakti hoon?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हाँ"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Kya aap kisi property ke baare mein jaankari chahte hain ya site visit book karna chahte hain?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "मतलब आप क्या-क्या बता सकते हो सो बताओ तो मुझे।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Main aapko hamare projects ki location, unit types aur site visit ke liye appointment book karne mein madad kar sakti hoon."
+      },
+      {
+        "speaker": "Caller",
+        "text": "बोनिंग ब्लड में क्या है"
+      },
+      {
+        "speaker": "Caller",
+        "text": "3 BHK flat"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Boring Road mein hamare paas 3 BHK flats ki uplabdhata hai, kya aap iska site visit karna chahenge?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "और दानापुर में भी क्या available है?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Danapur mein hamare projects ki jankari ke liye main aapko ek executive ka callback karwa sakti hoon, kya main aapka naam jaan sakti hoon?"
+      }
+    ]
+  },
+  {
+    "id": "ddb0d5e76747",
+    "started_at": "2026-07-04T04:12:22",
+    "ended_at": "2026-07-04T04:13:12",
+    "duration_seconds": 50,
+    "end_reason": "idle timeout",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": null,
+    "property_type": null,
+    "wants_site_visit": false,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "General Info",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "Customer inquiring about property options, no specific details provided.",
+    "num_turns": 7,
+    "est_cost_inr": 2.5,
+    "recording": "/api/recordings/ddb0d5e76747.wav",
+    "transcript": [
+      {
+        "speaker": "Caller",
+        "text": "हेलो, मेरी आवाज आ रही है।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Namaste, main Priya hoon Shree Balaji Properties se, kaise madad kar sakti hoon aapki?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "Hello."
+      },
+      {
+        "speaker": "Caller",
+        "text": "क्या कोई live है?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji haan, humare paas live properties ki jankari hai, kya aap mujhe bata sakte hain aap kis tarah ki property dekhna chahte hain?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Hello, aap line par hain?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Kya aap abhi bhi sun rahe hain?"
+      }
+    ]
+  },
+  {
+    "id": "b98d00a68e21",
+    "started_at": "2026-07-04T04:16:53",
+    "ended_at": "2026-07-04T04:20:50",
+    "duration_seconds": 236,
+    "end_reason": "client disconnected",
+    "caller_name": null,
+    "caller_phone": null,
+    "phone_valid": false,
+    "budget_min_inr": null,
+    "budget_max_inr": null,
+    "budget_mid_inr": null,
+    "location": "Boring Road",
+    "property_type": "3BHK Flat",
+    "wants_site_visit": true,
+    "appointment_when": null,
+    "appointment_date": null,
+    "appointment_time": null,
+    "intent": "Site Visit",
+    "source": "Unknown",
+    "sentiment": "Neutral",
+    "summary": "Customer is interested in visiting a 3BHK flat near Boring Road.",
+    "num_turns": 47,
+    "est_cost_inr": 11.8,
+    "recording": "/api/recordings/b98d00a68e21.wav",
+    "transcript": [
+      {
+        "speaker": "Caller",
+        "text": "हेलो, क्या मेरी आवाज आ रही है?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Haan, aapki awaaz aa rahi hai, main Priya hoon Shree Balaji Properties se. Kaise madad kar sakti hoon aapki?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "कर सकती हैं। मदद नहीं है तुम testing बताओ कि testing में तुमको कितना late लग रहा है।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Testing ke liye main"
+      },
+      {
+        "speaker": "Caller",
+        "text": "टेस्टिंग के लिए भैया।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Samajh gaya, aap testing ke liye call"
+      },
+      {
+        "speaker": "Caller",
+        "text": "समझ गए आप testing के लिए पहले।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, agar aapko property"
+      },
+      {
+        "speaker": "Caller",
+        "text": "जी। अगर आपको positive"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Agar aapko property mein interest hai, toh main"
+      },
+      {
+        "speaker": "Caller",
+        "text": "अरे आप तो करते हैं।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji, kya aap property mein visit ke liye interested hain?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "ठीक है ठीक है"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapka naam aur mobile number bata sakte hain?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "कुछ बहुत अंतर तो हमको नहीं लगा कि तुम fast हुए हो।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapka naam aur mobile number bataiye, taaki hum appointment"
+      },
+      {
+        "speaker": "Caller",
+        "text": "यहां पर जो है ना मैं बता रहा हूं।"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हाँ"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapka naam aur mobile number bataiye, taaki hum appointment fix kar sakein?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "हाँ हाँ"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Please provide your name and 10-digit mobile number, so I can assist"
+      },
+      {
+        "speaker": "Caller",
+        "text": "आज मैं और खास पूरी मना है।"
+      },
+      {
+        "speaker": "Caller",
+        "text": "अच्छा फिर से।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Hello, aap line par hain?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapka naam aur mobile number bata sakte"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Ji..."
+      },
+      {
+        "speaker": "Caller",
+        "text": "जी।"
+      },
+      {
+        "speaker": "Caller",
+        "text": "गांधी मैनान में plot है सुबह तक।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Agar aapko property ke baare mein jankari chahiye, toh hum"
+      },
+      {
+        "speaker": "Caller",
+        "text": "अगर आपको डॉक्टर के लाइन में जाना है"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Agar aapko property ke baare mein jankari chahiye,"
+      },
+      {
+        "speaker": "Caller",
+        "text": "जानकारी चाहिए।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Aapko kis tarah ki property mein interest hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "आप भी किस तरह की करते हैं?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Hum residential aur commercial properties ki madad karte hain. Aapko kis type ki property mein interest hai?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "गांधी मैदान के पास plot है।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Agar aapko site visit karni hai, toh mujhe apna naam aur mobile number bataiye, taaki appointment fix kar sakein."
+      },
+      {
+        "speaker": "Caller",
+        "text": "बोरिंग रोड में प्लॉट है हमको लेना है।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Agar aapko site visit karni hai, toh apna naam aur 10-digit mobile number bataiye, taaki hum appointment set kar sakein."
+      },
+      {
+        "speaker": "Caller",
+        "text": "पहले Boring Load के बारे में बताऊं।"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Sorry, mujhe Boring Load ke baare mein specific information nahi hai, kya aap property dekhna chahenge?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "3 BHK flat है तुम्हारे पास?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Haan, humare paas 3 BHK flats ki information hai, kya aap visit karna chahenge?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "कहां पे है? कौन सा location पे available है?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Mujhe maaf kijiye, specific location aur availability ke liye main aapko call back karne ki sujhav dungi. Kya aap apna naam aur mobile number bata sakte hain?"
+      },
+      {
+        "speaker": "Caller",
+        "text": "अच्छा। तुम जो human transfer करती हो वो कौन से number पर करती हो?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Main aapko direct transfer nahi karti, lekin agar aap chahte hain toh ek executive aapko call back karega. Kya aap apna naam aur mobile number bata sakte hain?"
+      }
+    ]
+  }
+]

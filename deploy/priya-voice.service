@@ -1,0 +1,18 @@
+[Unit]
+Description=Priya Voice Server (Vobiz telephony) - port 7860
+After=network.target
+
+[Service]
+Type=simple
+User=priya
+WorkingDirectory=/opt/priya
+EnvironmentFile=/opt/priya/.env
+ExecStart=/opt/priya/.venv/bin/python voice_server.py
+Restart=always
+RestartSec=3
+# Logs go to journald: view with `journalctl -u priya-voice -f`
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

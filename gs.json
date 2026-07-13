@@ -1,0 +1,20 @@
+{
+  "settings_init": "(self, model: 'str | None | _NotGiven' = <factory>, extra: 'dict[str, Any]' = <factory>, system_instruction: 'str | None | _NotGiven' = <factory>, temperature: float | None | pipecat.services.settings._NotGiven | openai.NotGiven = <factory>, max_tokens: int | None | pipecat.services.settings._NotGiven | openai.NotGiven = <factory>, top_p: float | None | pipecat.services.settings._NotGiven | openai.NotGiven = <factory>, top_k: 'int | None | _NotGiven' = <factory>, frequency_penalty: float | None | pipecat.services.settings._NotGiven | openai.NotGiven = <factory>, presence_penalty: float | None | pipecat.services.settings._NotGiven | openai.NotGiven = <factory>, seed: int | None | pipecat.services.settings._NotGiven | openai.NotGiven = <factory>, filter_incomplete_user_turns: 'bool | None | _NotGiven' = <factory>, user_turn_completion_config: 'UserTurnCompletionConfig | None | _NotGiven' = <factory>, max_completion_tokens: int | None | pipecat.services.settings._NotGiven | openai.NotGiven = <factory>) -> None",
+  "has_nested_Settings": true,
+  "is_dataclass": true,
+  "fields": [
+    "model",
+    "extra",
+    "system_instruction",
+    "temperature",
+    "max_tokens",
+    "top_p",
+    "top_k",
+    "frequency_penalty",
+    "presence_penalty",
+    "seed",
+    "filter_incomplete_user_turns",
+    "user_turn_completion_config",
+    "max_completion_tokens"
+  ]
+}

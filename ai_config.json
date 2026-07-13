@@ -1,0 +1,63 @@
+{
+  "businessProfile": {
+    "companyName": "Shree Balaji Properties",
+    "description": "Hum residential plots aur flats bechte hain Patna aur aas-paas ke areas mein. Site visit book karke humara executive aage ki detail deta hai.",
+    "city": "Patna",
+    "areasServed": [
+      "Gandhi Maidan",
+      "Kankarbagh",
+      "Boring Road",
+      "Danapur"
+    ],
+    "propertyTypes": [
+      "2BHK Flat",
+      "3BHK Flat",
+      "Residential Plot",
+      "Commercial"
+    ],
+    "contactPhone": "",
+    "contactEmail": "",
+    "businessHours": "subah 10 baje se shaam 7 baje tak, Monday se Saturday"
+  },
+  "persona": {
+    "tone": "friendly",
+    "language": "Hinglish",
+    "shortAnswers": true,
+    "customInstructions": "",
+    "agentName": "Priya"
+  },
+  "callRouting": {
+    "forwardingNumber": "",
+    "backupNumber": "",
+    "transferOnUnknown": true,
+    "rules": []
+  },
+  "leadRules": {
+    "hotMinInr": 4000000,
+    "warmMinInr": 2000000,
+    "requirePhoneForHot": true,
+    "customNotes": ""
+  },
+  "crm": {
+    "leadSheetUrl": "https://docs.google.com/spreadsheets/d/1q-i2SlRs6Pqn1FIdWr31ytbEB4OM7PxKY06MwpdrRGg/edit?usp=sharing",
+    "knowledgeSheetUrl": "https://docs.google.com/spreadsheets/d/1b73HSh2WdR9DjAmkkNobXq3UZ0W0NFiMCmg1_Tm_k5U/edit?usp=sharing",
+    "hubspot": {
+      "connected": false,
+      "token": ""
+    },
+    "zoho": {
+      "connected": false,
+      "token": ""
+    }
+  },
+  "whatsapp": {
+    "confirmationsEnabled": true,
+    "remindersEnabled": true,
+    "mapsLink": "",
+    "provider": "aisensy",
+    "aisensyApiKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhNDNhZGM3YjA4NjkzMGYxMjM5MGZjZSIsIm5hbWUiOiJWb2ljZXJhIiwiYXBwTmFtZSI6IkFpU2Vuc3kiLCJjbGllbnRJZCI6IjZhNDNhZGM3YjA4NjkzMGYxMjM5MGZjOCIsImFjdGl2ZVBsYW4iOiJGUkVFX0ZPUkVWRVIiLCJpYXQiOjE3ODI4MjAyOTV9.bNqNYs6cMVn_ixgNIuIr8kK-ztgiT-gXQkanU0i5HVE",
+    "confirmationTemplate": "",
+    "reminderTemplate": "",
+    "templateLang": "en_US"
+  }
+}
